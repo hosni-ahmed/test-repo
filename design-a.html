@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أمان — مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر (التصميم أ)</title>
+<link href="assets/fonts/fonts-ae7a37.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/a.css">
+<script src="assets/i18n-en.js"></script>
+<script src="assets/i18n.js"></script>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <div class="r"><span><i data-i="building" data-s="15"></i>موقع حكومي رسمي — دولة الكويت</span><span>الأحد 29 نوفمبر 2026</span></div>
+  <div class="r"><a href="#" data-lang-switch><i data-i="globe" data-s="15"></i><span>English</span></a><a href="tel:112"><i data-i="phone" data-s="15"></i>الطوارئ <b class="num">112</b></a></div>
+</div></div>
+
+<header>
+  <div class="wrap hd" style="position:relative">
+    <a class="brand" href="#">
+      <img data-emblem alt="شعار دولة الكويت">
+      <span class="sep"></span>
+      <span><b>أمان</b><small>مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر</small></span>
+    </a>
+    <nav id="nav" aria-label="القائمة الرئيسية"></nav>
+    <button class="btn btn-line burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><i data-i="menu"></i></button>
+
+  </div>
+</header>
+
+<main>
+<div class="slide s-hero" data-dot="الرئيسية">
+<div class="hero">
+  <div class="sky" data-skyline></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><i data-i="shield" data-s="16"></i>الأمانة العامة لمجلس الوزراء</span>
+      <h1>أمان</h1>
+      <h2>مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر</h2>
+      <p>مرجعكم الوطني للتأهب والإنذار المبكر والاستجابة — معلومة موثوقة في وقتها تحمي الأرواح والممتلكات.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#numbers"><i data-i="phone"></i>أرقام الطوارئ</a>
+        <a class="btn btn-brown" href="#weather"><i data-i="waves"></i>حالة الطقس والبحر</a>
+        <a class="btn btn-line" href="a-page.html?p=kit"><i data-i="book"></i>دليل الطوارئ</a>
+      </div>
+    </div>
+    <aside class="status" aria-label="حالة التأهب الوطني">
+      <div class="status-h"><span><i data-i="shield" data-s="18"></i>حالة التأهب الوطني</span><span class="lvl"><i></i><span id="aLvl"></span></span></div>
+      <div class="status-b">
+        <div class="meter" id="aMeter"></div>
+        <div class="ann" id="aList"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div class="quick"><div class="wrap">
+  <a class="tile red" href="#report"><span class="ic"><i data-i="alert" data-s="24"></i></span><span><b>الإبلاغ عن حادث</b><small>بلاغ سريع بموقعك</small></span></a>
+  <a class="tile" href="#numbers"><span class="ic"><i data-i="phone" data-s="24"></i></span><span><b>أرقام الطوارئ</b><small>كل الجهات في مكان واحد</small></span></a>
+  <a class="tile" href="a-page.html?p=rain"><span class="ic"><i data-i="book" data-s="24"></i></span><span><b>دليل الطوارئ</b><small>ماذا تفعل قبل وأثناء وبعد</small></span></a>
+  <a class="tile" href="a-page.html?p=shelters"><span class="ic"><i data-i="pin" data-s="24"></i></span><span><b>الملاجئ ونقاط التجمع</b><small>الأقرب إلى موقعك</small></span></a>
+</div></div>
+
+</div>
+
+<section id="weather" class="slide" data-dot="حالة الطقس الآن"><div class="wrap">
+  <div class="sh"><div><span class="k">الرصد والإنذار المبكر</span><h2>الطقس والبحر</h2><p>درجة الحرارة، الغبار، المطر، الرياح، المد والجزر، وكل التحذيرات السارية في البر والبحر.</p></div><span class="pill" id="wUpd"></span></div>
+  <div class="wx">
+    <div class="card wx-main">
+      <div><small id="wPlace"></small><div class="big num" id="wT"></div><b id="wC" style="font-size:19px"></b><div class="hl" id="wHL"></div></div>
+      <small id="wFeels"></small>
+      <svg class="dec" width="230" height="230" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    </div>
+    <div class="metrics" id="metrics"></div>
+  </div>
+</div></section>
+
+<section id="sea-now" class="slide" data-dot="البحر والتحذيرات"><div class="wrap">
+  <div class="wx2" style="margin-top:0">
+    <div class="card" id="tide-card">
+      <div class="ch"><h3><i data-i="waves"></i>المد والجزر — اليوم</h3><span class="pill" id="tNow"></span></div>
+      <div id="tide"></div>
+      <div class="tides" id="tides"></div>
+    </div>
+    <div class="card sea">
+      <div class="ch"><h3><i data-i="anchor"></i>حالة البحر</h3><span class="pill" style="background:#FBE9E7;color:#8f1d17">غير مناسب للإبحار</span></div>
+      <ul id="sea"></ul>
+    </div>
+  </div>
+  <div id="warnings" style="margin-top:28px">
+    <div class="ch"><h3 style="font-size:21px"><i data-i="alert"></i>التحذيرات الجوية السارية</h3>
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-w="land"><i data-i="road" data-s="16"></i>في البر</button><button role="tab" aria-selected="false" data-w="sea"><i data-i="anchor" data-s="16"></i>في البحر</button></div>
+    </div>
+    <div class="warns" id="warns"></div>
+  </div>
+</div></section>
+
+<section id="live-map" class="slide" data-dot="خريطة الطقس المباشرة"><div class="wrap">
+  <div class="card wmap" id="wmap" style="margin-top:0">
+    <div class="ch"><h3><i data-i="globe"></i>خريطة الطقس المباشرة</h3>
+      <div class="tabs" role="tablist" id="mapTabs">
+        <button role="tab" aria-selected="true" data-m="wind">الرياح</button>
+        <button role="tab" aria-selected="false" data-m="rain">المطر</button>
+        <button role="tab" aria-selected="false" data-m="waves">الأمواج</button>
+        <button role="tab" aria-selected="false" data-m="dustsm">الغبار</button>
+        <button role="tab" aria-selected="false" data-m="radar">رادار الأرصاد</button>
+      </div>
+    </div>
+    <iframe id="mapFrame" title="خريطة الطقس المباشرة" loading="lazy" referrerpolicy="no-referrer"></iframe>
+    <small id="mapSrc"></small>
+  </div>
+</div></section>
+
+<section class="dir slide" id="numbers" data-dot="أرقام الطوارئ"><div class="wrap">
+  <div class="sh"><div><span class="k">دليل الاتصال</span><h2>أرقام الطوارئ</h2><p>كل أرقام الجهات المعنية في مكان واحد — اضغط على الرقم للاتصال مباشرة.</p></div></div>
+  <div class="dir-tools">
+    <label class="field"><i data-i="search" data-s="18"></i><input id="dirQ" type="search" placeholder="ابحث عن جهة أو خدمة" aria-label="بحث في الدليل"></label>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="dir-grid" id="dirGrid"></div>
+</div></section>
+
+<section id="services" class="slide" data-dot="خدمات المركز"><div class="wrap">
+  <div class="sh"><div><span class="k">خدمات المركز</span><h2>كل ما تحتاجه للاستعداد</h2></div></div>
+  <div class="svc">
+    <a class="card" href="a-page.html?p=vision"><span class="ic"><i data-i="info" data-s="24"></i></span><span><b>عن المركز</b><small>الرسالة والأهداف والهيكل التنظيمي</small></span></a>
+    <a class="card" href="a-page.html?p=laws"><span class="ic"><i data-i="scale" data-s="24"></i></span><span><b>التشريعات</b><small>القوانين واللوائح المنظمة لإدارة الأزمات</small></span></a>
+    <a class="card" href="a-page.html?p=rain"><span class="ic"><i data-i="book" data-s="24"></i></span><span><b>دليل الأزمات</b><small>إرشادات شاملة لحماية نفسك وعائلتك</small></span></a>
+    <a class="card" href="a-page.html?p=stats"><span class="ic"><i data-i="chart" data-s="24"></i></span><span><b>مركز المعلومات</b><small>الإحصاءات والأبحاث والدراسات المتخصصة</small></span></a>
+    <a class="card" href="a-page.html?p=events"><span class="ic"><i data-i="news" data-s="24"></i></span><span><b>المركز الإعلامي</b><small>الأنشطة والفعاليات ومكتبة الصور والأرشيف</small></span></a>
+    <a class="card" href="a-page.html?p=courses"><span class="ic"><i data-i="users" data-s="24"></i></span><span><b>بوابة الجمهور</b><small>البلاغات والدورات والتطوع والوظائف</small></span></a>
+  </div>
+</div></section>
+
+<section id="activities" class="acts slide" data-dot="الأنشطة والفعاليات"><div class="wrap">
+  <div class="sh"><div><span class="k">المركز الإعلامي</span><h2>الأنشطة والفعاليات</h2><p>زيارات واجتماعات فريق العمل مع الجهات النظيرة لتبادل الخبرات في إدارة الطوارئ والأزمات.</p></div><a class="btn btn-line" href="a-page.html?p=events">عرض الكل <i data-i="chev" data-s="16"></i></a></div>
+  <div class="evs" id="evs"></div>
+</div></section>
+
+<section id="report" class="slide" data-dot="الإبلاغ عن حالة طارئة"><div class="wrap rep1">
+  <div class="card form">
+    <div class="sh" style="margin-bottom:14px"><div><span class="k">بلاغ سريع</span><h2 style="font-size:26px">الإبلاغ عن حالة طارئة</h2></div></div>
+    <div class="note"><i data-i="phone" data-s="18"></i>في الحالات المهددة للحياة اتصل بـ <span class="num">112</span> فوراً</div>
+    <label>نوع البلاغ</label>
+    <div class="seg" id="seg"><button type="button" aria-pressed="true">طوارئ</button><button type="button" aria-pressed="false">خطر محتمل</button></div>
+    <label for="loc">الموقع</label><input id="loc" placeholder="المنطقة، القطعة، الشارع أو أقرب معلم">
+    <label for="desc">الوصف</label><textarea id="desc" rows="3" placeholder="صف ما يحدث باختصار"></textarea>
+    <label for="tel">رقم الهاتف</label><input id="tel" inputmode="tel" placeholder="‎+965">
+    <button class="btn btn-brown" style="width:100%;margin-top:18px" type="button">إرسال البلاغ</button>
+  </div>
+</div></section>
+</main>
+<nav class="dots" id="dots" aria-label="أقسام الصفحة"></nav>
+
+<footer>
+  <div class="wrap ft">
+    <div><a class="brand" href="#"><img data-emblem alt="شعار دولة الكويت"><span><b>أمان</b><small>مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر — دولة الكويت</small></span></a></div>
+    <div><h5>المركز</h5><a href="a-page.html?p=vision">عن المركز</a><a href="a-page.html?p=laws">التشريعات</a><a href="a-page.html?p=events">المركز الإعلامي</a></div>
+    <div><h5>للجمهور</h5><a href="#weather">الطقس والبحر</a><a href="#numbers">أرقام الطوارئ</a><a href="#report">الإبلاغ عن حادث</a></div>
+    <div><h5>تواصل</h5><a href="a-page.html?p=contact">اتصل بنا</a><a href="#">سياسة الخصوصية</a><a href="#">إمكانية الوصول</a></div>
+  </div>
+  <div class="sky" data-skyline></div>
+  <div class="copy">© 2026 مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر — نموذج تصميمي (أ)، البيانات تجريبية</div>
+</footer>
+
+<script src="assets/shared.js"></script>
+<script>
+const A = AMAN, W = A.weather, $ = s => document.querySelector(s);
+A.buildNav($('#nav'), $('#burger'), { page: s => 'a-page.html?p=' + s });
+document.querySelectorAll('[data-skyline]').forEach(e => e.innerHTML = A.skyline());
+document.querySelectorAll('[data-emblem]').forEach(i => { i.onerror = () => { i.onerror = null; i.src = 'assets/emblem-placeholder.svg'; }; i.src = A.emblem; });
+
+// hero status + weather
+$('#evs').innerHTML = A.evCards(A.activities.slice(0, 4));
+
+// hero: national alert status + official announcements
+const AL = A.alerts;
+$('#aLvl').textContent = 'تأهّب ' + AL.levels[AL.level];
+$('#aMeter').innerHTML = AL.levels.map((l, i) => `<span class="${i < AL.level ? 'on' : i === AL.level ? 'on cur' : ''}" style="--k:${i}"><b></b>${l}</span>`).join('');
+$('#aList').innerHTML = AL.items.slice(0, 1).map(x => `<a href="${x.p ? 'a-page.html?p=' + x.p : '#'}"><span class="ic"><i data-i="${x.i}" data-s="17"></i></span><span><em>${x.tag} · ${x.when}</em><b>${x.t}</b><small>${x.d}</small></span></a>`).join('');
+$('#wPlace').textContent = W.place; $('#wT').textContent = W.temp + '°'; $('#wC').textContent = W.cond; $('#wUpd').textContent = W.updated;
+$('#wHL').innerHTML = `<span>العظمى <b class="num">${W.hi}°</b></span><span>الصغرى <b class="num">${W.lo}°</b></span>`;
+$('#wFeels').textContent = `درجة الحرارة المحسوسة ${W.feels}°`;
+$('#metrics').innerHTML = W.metrics.map(m => `<div class="card m"><div class="top"><span>${m.l}</span><i data-i="${m.i}"></i></div><b>${m.v}</b><small>${m.s}</small><div class="bar ${m.lvl}"><i style="width:${m.pct}%"></i></div></div>`).join('');
+$('#tide').innerHTML = A.tideSvg({ stroke: '#B48402', text: '#2A2118', mute: '#6B5F4E', now: '#B3261E', bg: '#fff' });
+$('#tNow').innerHTML = `<i data-i="up" data-s="14"></i>${W.tide.now} · ${W.tide.next}`;
+$('#tides').innerHTML = W.tide.ex.map(e => `<div class="${e.hi ? 'hi' : 'lo'}"><i data-i="${e.hi ? 'up' : 'down'}" data-s="18"></i><span>${e.hi ? 'مد' : 'جزر'}<b class="num">${e.t}</b></span></div>`).join('');
+$('#sea').innerHTML = [['ارتفاع الموج', W.sea.wave], ['حالة البحر', W.sea.state], ['الرياح البحرية', W.sea.wind], ['حرارة سطح البحر', W.sea.temp]].map(r => `<li><span>${r[0]}</span><b>${r[1]}</b></li>`).join('');
+const warns = k => { $('#warns').innerHTML = W.warnings[k].map(w => `<article class="w ${w.lvl}"><span class="tg"><i data-i="alert" data-s="15"></i>${w.tag}</span><h4>${w.t}</h4><p>${w.d}</p><small>${w.until}</small></article>`).join(''); A.hydrate($('#warns')); };
+document.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { document.querySelectorAll('[data-w]').forEach(x => x.setAttribute('aria-selected', x === b)); warns(b.dataset.w); });
+warns('land');
+// menu links "تحذيرات البر / البحر": open the right tab and scroll to the warnings
+const goWarn = h => { const k = { '#warn-land': 'land', '#warn-sea': 'sea' }[h]; if (!k) return false; document.querySelector(`[data-w="${k}"]`).click(); $('#warnings').scrollIntoView({ behavior: 'instant' }); return true; };
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="#warn-"]'); if (a && goWarn(a.getAttribute('href'))) { e.preventDefault(); history.replaceState(null, '', a.getAttribute('href')); document.querySelectorAll('#nav .ni.open').forEach(n => n.classList.remove('open')); } });
+if (location.hash) addEventListener('load', () => goWarn(location.hash));
+addEventListener('hashchange', () => goWarn(location.hash));
+
+// live weather map (Windy embed + Kuwait Met radar)
+const mapUrl = m => m === 'radar' ? 'https://www.met.gov.kw/Radar/maxz.php?lang=arb' : `https://embed.windy.com/embed2.html?lat=28.9&lon=48.2&zoom=7&level=surface&overlay=${m}&product=ecmwf&message=true&calendar=now&type=map&location=coordinates&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1`;
+const setMap = m => { $('#mapFrame').src = mapUrl(m); $('#mapSrc').textContent = m === 'radar' ? 'المصدر: إدارة الأرصاد الجوية — met.gov.kw' : 'المصدر: Windy.com'; document.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-selected', x.dataset.m === m)); };
+$('#mapTabs').onclick = e => { const b = e.target.closest('[data-m]'); if (b) setMap(b.dataset.m); };
+setMap('wind');
+
+// full-screen sections: side dots + highlight the section in view
+const slides = [...document.querySelectorAll('.slide')];
+$('#dots').innerHTML = slides.map((x, i) => `<a href="#${x.id || (x.id = 'slide-' + i)}"><span>${x.dataset.dot}</span></a>`).join('');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) $('#dots').querySelectorAll('a').forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -45% 0px' });
+slides.forEach(x => io.observe(x));
+
+// emergency numbers directory
+const all = A.numbers.flatMap(g => g.items.map(i => ({ ...i, cat: g.cat })));
+const hit = (i, q) => !q || (i.n + i.d + i.t + i.cat).includes(q);
+let cat = 'الكل';
+const dirRender = () => { const q = $('#dirQ').value.trim(); const it = all.filter(i => (cat === 'الكل' || i.cat === cat) && hit(i, q));
+  $('#dirGrid').innerHTML = it.map(i => `<a class="nc ${i.main ? 'main' : ''}" href="tel:${i.t}"><span class="ic"><i data-i="${i.i}" data-s="${i.main ? 30 : 20}"></i></span><span><strong>${i.n}</strong><small>${i.d}</small></span><span class="call">${i.main ? 'اتصل الآن' : 'اتصال'}<b class="num">${i.t}</b></span></a>`).join('') || '<p class="empty">لا توجد نتائج مطابقة</p>'; A.hydrate($('#dirGrid')); };
+$('#chips').innerHTML = ['الكل', ...A.numbers.map(g => g.cat)].map((c, i) => `<button aria-pressed="${!i}">${c}</button>`).join('');
+$('#chips').onclick = e => { const b = e.target.closest('button'); if (!b) return; cat = b.textContent; [...$('#chips').children].forEach(x => x.setAttribute('aria-pressed', x === b)); dirRender(); };
+$('#dirQ').oninput = dirRender;
+$('#seg').onclick = e => { const b = e.target.closest('button'); if (b) [...$('#seg').children].forEach(x => x.setAttribute('aria-pressed', x === b)); };
+dirRender(); A.hydrate();
+</script>
+</body>
+</html>

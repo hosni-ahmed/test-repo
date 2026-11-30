@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أمان — مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر</title>
+<link href="assets/fonts/fonts-ae7a37.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/a.css">
+<script src="assets/i18n-en.js"></script>
+<script src="assets/i18n.js"></script>
+<link rel="stylesheet" href="assets/a-page.css">
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <div class="r"><span><i data-i="building" data-s="15"></i>موقع حكومي رسمي — دولة الكويت</span><span>الأحد 29 نوفمبر 2026</span></div>
+  <div class="r"><a href="#" data-lang-switch><i data-i="globe" data-s="15"></i><span>English</span></a><a href="tel:112"><i data-i="phone" data-s="15"></i>الطوارئ <b class="num">112</b></a></div>
+</div></div>
+
+<header>
+  <div class="wrap hd" style="position:relative">
+    <a class="brand" href="design-a.html">
+      <img data-emblem alt="شعار دولة الكويت">
+      <span class="sep"></span>
+      <span><b>أمان</b><small>مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر</small></span>
+    </a>
+    <nav id="nav" aria-label="القائمة الرئيسية"></nav>
+    <button class="btn btn-line burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><i data-i="menu"></i></button>
+  </div>
+</header>
+
+<main>
+  <div class="ph-hero">
+    <div class="sky" data-skyline></div>
+    <div class="wrap">
+      <div class="crumb" id="crumb"></div>
+      <h1 id="pT"></h1>
+      <p id="pL"></p>
+    </div>
+  </div>
+  <div class="wrap pg">
+    <aside class="aside">
+      <div class="side" id="side" role="navigation" aria-label="صفحات القسم"></div>
+      <a class="help" href="tel:112"><span><small>في حالات الطوارئ</small>اتصل الآن</span><b class="num">112</b></a>
+    </aside>
+    <article class="body" id="body"></article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <div><a class="brand" href="design-a.html"><img data-emblem alt="شعار دولة الكويت"><span><b>أمان</b><small>مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر — دولة الكويت</small></span></a></div>
+    <div><h5>المركز</h5><a href="a-page.html?p=vision">عن المركز</a><a href="a-page.html?p=laws">التشريعات</a><a href="a-page.html?p=events">المركز الإعلامي</a></div>
+    <div><h5>للجمهور</h5><a href="design-a.html#weather">الطقس والبحر</a><a href="design-a.html#numbers">أرقام الطوارئ</a><a href="design-a.html#report">الإبلاغ عن حادث</a></div>
+    <div><h5>تواصل</h5><a href="a-page.html?p=contact">اتصل بنا</a><a href="#">سياسة الخصوصية</a><a href="#">إمكانية الوصول</a></div>
+  </div>
+  <div class="sky" data-skyline></div>
+  <div class="copy">© 2026 مركز إدارة الطوارئ والأزمات والكوارث والحد من المخاطر — نموذج تصميمي (أ)، البيانات تجريبية</div>
+</footer>
+
+<script src="assets/shared.js"></script>
+<script src="assets/pages.js"></script>
+<script>
+const A = AMAN, PG = AMAN_PAGES, $ = s => document.querySelector(s), url = s => 'a-page.html?p=' + s;
+let slug = new URLSearchParams(location.search).get('p'); if (!PG.pages[slug]) slug = 'vision';
+const page = PG.pages[slug], group = A.menu.find(m => m.s && m.s.some(s => s[2] === slug)), sibs = group.s.filter(s => s[2]), ix = sibs.findIndex(s => s[2] === slug);
+
+document.title = `${page.t} — أمان`;
+A.buildNav($('#nav'), $('#burger'), { page: url, home: 'design-a.html', current: slug });
+document.querySelectorAll('[data-skyline]').forEach(e => e.innerHTML = A.skyline());
+document.querySelectorAll('[data-emblem]').forEach(i => { i.onerror = () => { i.onerror = null; i.src = 'assets/emblem-placeholder.svg'; }; i.src = A.emblem; });
+
+$('#crumb').innerHTML = `<a href="design-a.html">الرئيسية</a><i data-i="chev" data-s="14"></i><a href="${url(sibs[0][2])}">${group.l}</a><i data-i="chev" data-s="14"></i><span>${page.t}</span>`;
+$('#pT').textContent = page.t; $('#pL').textContent = page.lead;
+$('#side').innerHTML = `<h4>${group.l}</h4>` + sibs.map(s => `<a href="${url(s[2])}" ${s[2] === slug ? 'aria-current="page"' : ''}>${s[0]}${s[3] === 'soon' ? '<em class="soon">قريباً</em>' : ''}</a>`).join('');
+const pv = sibs[ix - 1], nx = sibs[ix + 1];
+$('#body').innerHTML = PG.render(page) + `<div class="pn">${pv ? `<a class="pv" href="${url(pv[2])}"><i data-i="chev" data-s="18"></i><span><small>السابق</small>${pv[0]}</span></a>` : '<span></span>'}${nx ? `<a class="nx" href="${url(nx[2])}"><i data-i="chev" data-s="18"></i><span><small>التالي</small>${nx[0]}</span></a>` : ''}</div>`;
+
+A.hydrate();
+// photo library: filter by activity
+document.addEventListener('click', e => { const b = e.target.closest('.b-chips button'); if (!b) return; b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); document.querySelectorAll('.b-photos a').forEach(a => a.hidden = !!b.dataset.k && a.dataset.k !== b.dataset.k); });
+// jump to #anchor after the page content is rendered (smooth scrolling and the late emblem load would otherwise skip it)
+if (location.hash) { const go = () => document.querySelector(location.hash)?.scrollIntoView({ behavior: 'instant' }); requestAnimationFrame(() => setTimeout(go, 30)); addEventListener('load', go); }
+</script>
+</body>
+</html>
